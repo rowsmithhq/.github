@@ -1,8 +1,8 @@
-## Rowsmith HQ
+## Rowsmith HQ: we craft AI agents and tools that do the work for you
 
-**AI agents and automation that do your busywork.**
+**Rowsmith HQ is an AI company. We build autonomous AI agents, multi-agent orchestration and AI tools for businesses worldwide. Remote-first.**
 
-We build AI agents, multi-agent orchestration (planner, workers, checker), automations, and the data pipelines that feed AI.
+Every build has a checker agent that sends weak work back, is tested on known answers, and shows the AI cost of each run.
 
 ![Agents working: planner, workers, checker, report](https://raw.githubusercontent.com/rowsmithhq/agent-orchestra/main/docs/demo.gif)
 
